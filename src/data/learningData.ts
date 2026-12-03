@@ -1,19 +1,31 @@
 import { AntonimExample, QuizQuestion, SinonimExample } from '../types';
+import heroChildrenLearningImg from '../assets/images/hero_children_learning_1796314160123.jpg';
+import mascotKataBookImg from '../assets/images/mascot_kata_book_1796314159267.jpg';
+import sinonimSenangGembiraImg from '../assets/images/sinonim_senang_gembira_1796314161856.jpg';
+import minecraftSkyVillageBgImg from '../assets/images/minecraft_sky_village_bg_1796316033358.jpg';
+import minecraftMeadowHorizonBgImg from '../assets/images/minecraft_meadow_horizon_bg_1796316033694.jpg';
+import minecraftLibraryRoomBgImg from '../assets/images/minecraft_library_room_bg_1796316033442.jpg';
+import cardMcSinonimImg from '../assets/images/card_mc_sinonim_1796317589987.jpg';
+import cardMcAntonimImg from '../assets/images/card_mc_antonim_1796317590186.jpg';
+import cardMcPermainanImg from '../assets/images/card_mc_permainan_1796317590128.jpg';
+import cardMcKuisImg from '../assets/images/card_mc_kuis_1796317590998.jpg';
+import gameRealIceCubesImg from '../assets/images/game_real_ice_cubes_1796317590727.jpg';
+import gameRealElephantMeadowImg from '../assets/images/game_real_elephant_meadow_1796317591927.jpg';
 
-export const HERO_IMAGE_PATH = '/src/assets/images/hero_children_learning_1796314160123.jpg';
-export const MASCOT_IMAGE_PATH = '/src/assets/images/mascot_kata_book_1796314159267.jpg';
-export const SINONIM_HERO_IMAGE = '/src/assets/images/sinonim_senang_gembira_1796314161856.jpg';
-export const MINECRAFT_SKY_VILLAGE_BG = '/src/assets/images/minecraft_sky_village_bg_1796316033358.jpg';
-export const MINECRAFT_MEADOW_BG = '/src/assets/images/minecraft_meadow_horizon_bg_1796316033694.jpg';
-export const MINECRAFT_LIBRARY_BG = '/src/assets/images/minecraft_library_room_bg_1796316033442.jpg';
+export const HERO_IMAGE_PATH = heroChildrenLearningImg;
+export const MASCOT_IMAGE_PATH = mascotKataBookImg;
+export const SINONIM_HERO_IMAGE = sinonimSenangGembiraImg;
+export const MINECRAFT_SKY_VILLAGE_BG = minecraftSkyVillageBgImg;
+export const MINECRAFT_MEADOW_BG = minecraftMeadowHorizonBgImg;
+export const MINECRAFT_LIBRARY_BG = minecraftLibraryRoomBgImg;
 
-export const CARD_MC_SINONIM = '/src/assets/images/card_mc_sinonim_1796317589987.jpg';
-export const CARD_MC_ANTONIM = '/src/assets/images/card_mc_antonim_1796317590186.jpg';
-export const CARD_MC_PERMAINAN = '/src/assets/images/card_mc_permainan_1796317590128.jpg';
-export const CARD_MC_KUIS = '/src/assets/images/card_mc_kuis_1796317590998.jpg';
+export const CARD_MC_SINONIM = cardMcSinonimImg;
+export const CARD_MC_ANTONIM = cardMcAntonimImg;
+export const CARD_MC_PERMAINAN = cardMcPermainanImg;
+export const CARD_MC_KUIS = cardMcKuisImg;
 
-export const GAME_REAL_ICE = '/src/assets/images/game_real_ice_cubes_1796317590727.jpg';
-export const GAME_REAL_ELEPHANT = '/src/assets/images/game_real_elephant_meadow_1796317591927.jpg';
+export const GAME_REAL_ICE = gameRealIceCubesImg;
+export const GAME_REAL_ELEPHANT = gameRealElephantMeadowImg;
 
 export const SINONIM_EXAMPLES: SinonimExample[] = [
   {

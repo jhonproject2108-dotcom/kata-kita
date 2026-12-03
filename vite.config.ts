@@ -6,12 +6,26 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/kata-kita/',
     plugins: [
       react(),
       tailwindcss(),
-      // Copies src/assets into dist/ so root-relative URLs like
-      // "/src/assets/images/..." (e.g. generate_image output) still resolve
-      // in production builds. Do not remove.
+      // Ensures local dev server root "/" seamlessly opens "/kata-kita/" during preview
+      {
+        name: 'dev-root-redirect',
+        apply: 'serve',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            if (req.url === '/' || req.url === '') {
+              res.writeHead(302, {Location: '/kata-kita/'});
+              res.end();
+              return;
+            }
+            next();
+          });
+        },
+      },
+      // Copies src/assets into dist/ so any direct asset paths still resolve in production builds.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
