@@ -172,7 +172,7 @@ export const TeacherDashboardPage: React.FC<TeacherDashboardPageProps> = ({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.setAttribute('download', 'laporan-kelas-3-bantuan-kata.csv');
+    link.setAttribute('download', 'laporan-kelas-3-kata-kita.csv');
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

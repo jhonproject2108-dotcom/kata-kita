@@ -452,7 +452,7 @@ export default function App() {
             {/* Brand & Tagline */}
             <div className="md:col-span-4 space-y-2">
               <p className="font-display text-lg font-extrabold text-[#23292E]">
-                Bantuan Kata
+                Kata Kita
               </p>
               <p className="text-xs sm:text-sm font-medium text-slate-600 leading-relaxed">
                 Media Pembelajaran Bahasa Indonesia Kelas 3 MI — Mengenal Sinonim dan Antonim. Belajar Kata, Temukan Makna, Jadilah Penjelajah Bahasa!

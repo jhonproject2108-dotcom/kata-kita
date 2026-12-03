@@ -70,7 +70,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="text-left group whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#6BAF5D] rounded-lg"
         >
           <span className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#23292E] group-hover:text-[#4E8A42] transition-colors">
-            Bantuan Kata
+            Kata Kita
           </span>
         </button>
 

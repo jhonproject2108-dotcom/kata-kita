@@ -270,7 +270,7 @@ export const GamesPage: React.FC<GamesPageProps> = ({
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
               <div className="lg:col-span-7 space-y-2">
                 <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-[#23292E]">
-                  Permainan <span className="text-[#6BAF5D]">Bantuan Kata</span>
+                  Permainan <span className="text-[#6BAF5D]">Kata Kita</span>
                 </h1>
                 <p className="text-base font-semibold text-slate-700">
                   Halo <strong>{progress.studentName}</strong>! Pilih salah satu dari empat permainan seru untuk menguji pemahaman Sinonim &amp; Antonim.
