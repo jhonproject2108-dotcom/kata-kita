@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Kata",
+  "description": "Media pembelajaran interaktif Bahasa Indonesia Kelas 3 MI tentang Mengenal Sinonim dan Antonim bersama Maskot KATA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
